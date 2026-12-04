@@ -5,6 +5,7 @@ import "@/features/agency/agency.css";
 import "@/components/ui/button.css";
 import { contactEmail } from "@/features/agency/contact/contact-config";
 import { getSiteUrl, safeJsonLd } from "@/lib/seo";
+import { siteKeywords } from "@/lib/keywords";
 import { agencyServiceArea } from "@/features/agency/content";
 
 const inter = Inter({
@@ -20,9 +21,17 @@ const geist = Geist({
 });
 
 const siteUrl = getSiteUrl();
-const siteTitle = "Freelance Agency in Shivamogga (Shimoga) | MOTIVE 9";
+const siteTitle =
+  "Creative & Social Media Agency in Shivamogga (Shimoga) | MOTIVE 9";
 const siteDescription =
-  "MOTIVE 9 is a freelance agency serving Shivamogga (Shimoga), Karnataka, with web and app development, UI/UX design, and AI workflow automation.";
+  "MOTIVE 9 is a freelancing team and creative, social media and web design agency in Shivamogga (Shimoga), Karnataka. Websites, apps, UI/UX, social media creatives, Meta ads and AI automation.";
+// A Search Console meta token only: an HTML-file name here would print a tag Google cannot use.
+const googleVerification =
+  process.env.NEXT_PUBLIC_GOOGLE_SITE_VERIFICATION?.trim();
+const validGoogleVerification =
+  googleVerification && !googleVerification.endsWith(".html")
+    ? googleVerification
+    : undefined;
 
 export const metadata: Metadata = {
   title: {
@@ -30,6 +39,7 @@ export const metadata: Metadata = {
     template: "%s | MOTIVE 9",
   },
   description: siteDescription,
+  keywords: siteKeywords,
   ...(siteUrl
     ? {
         metadataBase: siteUrl,
@@ -59,12 +69,8 @@ export const metadata: Metadata = {
     title: siteTitle,
     description: siteDescription,
   },
-  ...(process.env.NEXT_PUBLIC_GOOGLE_SITE_VERIFICATION
-    ? {
-        verification: {
-          google: process.env.NEXT_PUBLIC_GOOGLE_SITE_VERIFICATION,
-        },
-      }
+  ...(validGoogleVerification
+    ? { verification: { google: validGoogleVerification } }
     : {}),
 };
 
@@ -78,6 +84,10 @@ const organizationSchema = {
     "Website development",
     "Mobile app development",
     "UI/UX design",
+    "Social media marketing",
+    "Social media creative design",
+    "Meta ads campaigns",
+    "Branding and poster design",
     "AI workflow automation",
     "Creative design and campaigns",
     "Product consulting",

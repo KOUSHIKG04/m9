@@ -6,7 +6,8 @@ export default function LoadingService() {
       <SiteHeader />
       <main className="section-pad">
         <div className="container" role="status">
-          <h1 className="display-heading">Our expertise.</h1>
+          {/* Not an h1: this shell ships in the static HTML beside the page's own h1. */}
+          <p className="display-heading">Our expertise.</p>
           <p>Loading service details...</p>
         </div>
       </main>

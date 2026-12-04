@@ -9,7 +9,7 @@ export function GET() {
     "",
     "> An independent freelancing agency serving Shivamogga (Shimoga), Karnataka, India, and remote teams.",
     "",
-    "MOTIVE 9 provides web and app development, UI/UX design, creative design and campaigns, AI workflow automation, and product consulting.",
+    "MOTIVE 9 is a creative and social media agency providing web and app development, UI/UX design, creative design and campaigns, social media marketing and Meta ads, AI workflow automation, and product consulting.",
     "",
     "## Website",
     `- [Home](${canonicalUrl("/") ?? "/"})`,

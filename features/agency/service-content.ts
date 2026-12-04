@@ -2,10 +2,22 @@ export const servicePages = [
   {
     slug: "web-app-development",
     sectionTitle: "Web & App Development",
-    title: "Website & App Development in Shivamogga",
-    primaryKeyword: "website development in Shivamogga",
+    title: "Website Design & App Development in Shivamogga",
+    primaryKeyword: "website design in Shivamogga",
+    keywords: [
+      "website design Shivamogga",
+      "website designers in Shimoga",
+      "web development company Shivamogga",
+      "freelance web developer Shimoga",
+      "app development Shivamogga",
+      "mobile app developer Shimoga",
+      "e-commerce website Shivamogga",
+      "Next.js developer Karnataka",
+      "website redesign Shivamogga",
+      "business website Shimoga",
+    ],
     description:
-      "Freelance website and app development in Shivamogga (Shimoga), including responsive business websites, SaaS MVPs, dashboards, and mobile apps.",
+      "Website design and app development in Shivamogga (Shimoga), including responsive business websites, SaaS MVPs, dashboards, and mobile apps.",
     intro:
       "We design and build websites and apps for businesses in Shivamogga (Shimoga) and remote teams, from focused landing pages to custom web products.",
     paragraphs: [
@@ -24,7 +36,12 @@ export const servicePages = [
       {
         question: "How do I choose the best freelancing agency in Shivamogga?",
         answer:
-          "Review relevant portfolio work, agree on the scope and ownership of deliverables, and discuss timelines, costs, and support after launch. MOTIVE 9 offers web and app development, UI/UX design, and AI automation for businesses in Shivamogga, also known as Shimoga.",
+          "Review relevant portfolio work, agree on the scope and ownership of deliverables, and discuss timelines, costs, and support after launch. MOTIVE 9 is a freelancing team in Shivamogga, also known as Shimoga, offering web and app development, UI/UX design, social media creatives, and AI automation.",
+      },
+      {
+        question: "Should I hire a freelancer or an agency in Shimoga?",
+        answer:
+          "A freelancer is usually one person; an agency brings design, development, and campaigns together. MOTIVE 9 is a small freelancing team in Shivamogga (Shimoga), so you talk directly to the people doing the work while still getting design, build, and social media under one roof.",
       },
       {
         question: "Can you build a website from a Figma design?",
@@ -48,6 +65,15 @@ export const servicePages = [
     sectionTitle: "UI/UX Design",
     title: "UI/UX Design in Shivamogga",
     primaryKeyword: "UI/UX design in Shivamogga",
+    keywords: [
+      "UI/UX designer Shivamogga",
+      "UI UX design Shimoga",
+      "Figma designer Shivamogga",
+      "app design Shimoga",
+      "website UX audit Karnataka",
+      "freelance UI designer Shimoga",
+      "prototype design Shivamogga",
+    ],
     description:
       "Freelance UI/UX design in Shivamogga (Shimoga), with Figma wireframes, website and app interfaces, clickable prototypes, and design systems.",
     intro:
@@ -85,10 +111,21 @@ export const servicePages = [
   {
     slug: "creative-campaigns",
     sectionTitle: "Creative & Campaigns",
-    title: "Creative Design & Campaigns in Shivamogga",
-    primaryKeyword: "creative design services in Shivamogga",
+    title: "Creative Agency in Shivamogga (Shimoga)",
+    primaryKeyword: "creative agency in Shivamogga",
+    keywords: [
+      "creative agency in Shivamogga",
+      "creative agency in Shimoga",
+      "branding agency Shivamogga",
+      "graphic designer Shimoga",
+      "freelance graphic designer Shivamogga",
+      "logo design Shivamogga",
+      "poster design Shimoga",
+      "banner design Shivamogga",
+      "advertising agency Shimoga",
+    ],
     description:
-      "Creative design in Shivamogga (Shimoga), including brand assets, social media creatives, event graphics, and AI-assisted Meta ad campaigns.",
+      "Creative agency in Shivamogga (Shimoga) for brand assets, posters, social media creatives, event graphics, and AI-assisted Meta ad campaigns.",
     intro:
       "Campaign visuals should feel connected to the brand and clear in the moment they appear. We create practical digital assets and campaign creative that give a message a consistent visual voice.",
     paragraphs: [
@@ -122,10 +159,74 @@ export const servicePages = [
     ],
   },
   {
+    slug: "social-media-marketing",
+    sectionTitle: "Social Media Marketing",
+    title: "Social Media Agency in Shivamogga (Shimoga)",
+    primaryKeyword: "social media agency in Shivamogga",
+    keywords: [
+      "social media agency in Shivamogga",
+      "social media agency in Shimoga",
+      "social media marketing Shivamogga",
+      "digital marketing agency Shimoga",
+      "Instagram marketing Shivamogga",
+      "Facebook ads Shimoga",
+      "Meta ads agency Karnataka",
+      "social media post design Shivamogga",
+      "reels cover design Shimoga",
+    ],
+    description:
+      "Social media agency in Shivamogga (Shimoga) for Instagram and Facebook post designs, carousels, reel covers, and Meta ad campaigns with A/B testing.",
+    intro:
+      "Your feed is often the first place people check before they call. We design social media content and run Meta ad campaigns for businesses in Shivamogga (Shimoga), across Karnataka, and for remote teams.",
+    paragraphs: [
+      "We design Instagram and Facebook posts, carousels, reel covers, event posters, and offer creatives that look like they belong to one brand. Each piece is sized for its platform and written around one clear message and one next step.",
+      "For paid reach, we can set up and manage Meta campaigns on Instagram and Facebook, prepare creative variations, and A/B test them to see which message works with your audience. AI-assisted tools can help with ideas and variations, and every piece is reviewed by a person before it goes out.",
+    ],
+    deliverables: [
+      "Instagram and Facebook post designs",
+      "Carousels, reel covers, and story graphics",
+      "Event and offer posters",
+      "Meta ads campaign setup and management",
+      "Ad creative variations and A/B testing",
+      "Brand colours and templates for a consistent feed",
+    ],
+    faqs: [
+      {
+        question: "How do I choose a social media agency in Shivamogga?",
+        answer:
+          "Look at work they have designed, ask who will make your posts, and agree what is included each month before you start. MOTIVE 9 designs social media creatives and runs Meta ad campaigns for businesses in Shivamogga, also known as Shimoga.",
+      },
+      {
+        question: "Do you design Instagram posts and carousels?",
+        answer:
+          "Yes. We design posts, carousels, reel covers, story graphics, and posters for Instagram and Facebook, using your brand colours so the feed looks consistent.",
+      },
+      {
+        question: "Can you run Instagram and Facebook ads?",
+        answer:
+          "Campaign support can include setting up Meta ads, preparing creative variations, managing the campaign, and A/B testing. The exact scope depends on your goals, budget, and account access.",
+      },
+      {
+        question: "Do you also build the website people land on?",
+        answer:
+          "Yes. We also design and build websites, so the ad, the post, and the page people land on can share one message and make the next step clear.",
+      },
+    ],
+  },
+  {
     slug: "ai-automation",
     sectionTitle: "AI & Automation",
     title: "AI Workflow Automation in Shivamogga",
     primaryKeyword: "AI automation services in Shivamogga",
+    keywords: [
+      "AI automation Shivamogga",
+      "AI automation agency Karnataka",
+      "WhatsApp automation Shimoga",
+      "n8n automation India",
+      "chatbot development Shivamogga",
+      "AI agent development Karnataka",
+      "business automation Shimoga",
+    ],
     description:
       "AI automation for Shivamogga (Shimoga) businesses, including n8n workflows, AI agents, RAG systems, and WhatsApp and Telegram integrations.",
     intro:
@@ -165,6 +266,14 @@ export const servicePages = [
     sectionTitle: "Consulting & Ongoing Support",
     title: "Product Consulting & Support in Shivamogga",
     primaryKeyword: "product development consulting in Shivamogga",
+    keywords: [
+      "MVP development Shivamogga",
+      "startup consulting Shimoga",
+      "website maintenance Shivamogga",
+      "freelance developer support Shimoga",
+      "frontend bug fixing India",
+      "product consultant Karnataka",
+    ],
     description:
       "Product consulting in Shivamogga (Shimoga), with MVP planning, prototypes, frontend fixes, AI-assisted development, and ongoing website support.",
     intro:

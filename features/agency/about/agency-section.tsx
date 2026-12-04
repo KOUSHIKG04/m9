@@ -11,14 +11,23 @@ export function AgencySection() {
           <span>people connect with.</span>
         </h2>
         <p className="agency-local-copy">
-          MOTIVE 9 is a freelancing agency serving Shivamogga (Shimoga),
-          Karnataka. We design and build{" "}
+          MOTIVE 9 is a freelancing team and a creative and social media agency
+          in Shivamogga (Shimoga), Karnataka, working with businesses in
+          Bhadravathi, Sagara, Davanagere and across Karnataka. We design and
+          build{" "}
           <Link href="/services/web-app-development">
             business websites and mobile apps
           </Link>
-          , <Link href="/services/ui-ux-design">UI/UX experiences</Link>, and{" "}
-          <Link href="/services/ai-automation">AI automations</Link> for local
-          businesses and remote teams.
+          , <Link href="/services/ui-ux-design">UI/UX experiences</Link>,{" "}
+          <Link href="/services/social-media-marketing">
+            social media creatives and Meta ads
+          </Link>
+          ,{" "}
+          <Link href="/services/creative-campaigns">
+            posters and brand assets
+          </Link>
+          , and <Link href="/services/ai-automation">AI automations</Link> for
+          local businesses and remote teams.
         </p>
       </div>
     </section>

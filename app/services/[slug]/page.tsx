@@ -3,6 +3,7 @@ import { notFound } from "next/navigation";
 import { servicePages } from "@/features/agency/service-content";
 import { ServiceDetail } from "@/features/agency/details/service-detail";
 import { canonicalUrl } from "@/lib/seo";
+import { siteKeywords } from "@/lib/keywords";
 
 export function generateStaticParams() {
   return servicePages.map(({ slug }) => ({ slug }));
@@ -26,6 +27,7 @@ export async function generateMetadata({
   return {
     title: service.title,
     description: service.description,
+    keywords: [...new Set([...service.keywords, ...siteKeywords])],
     ...(canonical ? { alternates: { canonical } } : {}),
     openGraph: {
       title: `${service.title} | MOTIVE 9`,
