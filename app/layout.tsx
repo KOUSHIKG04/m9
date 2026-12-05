@@ -3,7 +3,10 @@ import { Inter, Geist } from "next/font/google";
 import "./globals.css";
 import "@/features/agency/agency.css";
 import "@/components/ui/button.css";
-import { contactEmail } from "@/features/agency/contact/contact-config";
+import {
+  contactEmail,
+  socialLinks,
+} from "@/features/agency/contact/contact-config";
 import { getSiteUrl, safeJsonLd } from "@/lib/seo";
 import { siteKeywords } from "@/lib/keywords";
 import { agencyServiceArea } from "@/features/agency/content";
@@ -96,11 +99,7 @@ const organizationSchema = {
     ? { "@id": `${siteUrl.toString()}#organization`, url: siteUrl.toString() }
     : {}),
   email: contactEmail,
-  sameAs: [
-    "https://www.instagram.com/motive_9_?cplk=MWdvYzlnc3l2Znc0dw%3D%3D&utm_source=qr",
-    "https://www.facebook.com/profile.php?id=61596022355419",
-    "https://www.linkedin.com/in/motive-9-media-093774448",
-  ],
+  sameAs: [socialLinks.instagram, socialLinks.facebook, socialLinks.linkedin],
 };
 
 const websiteSchema = {

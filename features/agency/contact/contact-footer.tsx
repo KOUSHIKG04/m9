@@ -4,6 +4,7 @@ import { SocialIcon } from "./social-icon";
 import { agency } from "../content";
 import { SectionLabel } from "../shared/section-label";
 import { ContactActions } from "./contact-actions";
+import { socialLinks } from "./contact-config";
 
 export function ContactFooter({
   footerOnly = false,
@@ -40,7 +41,7 @@ export function ContactFooter({
       )}
       <div className="footer-socials" aria-label="Social media">
         <a
-          href="https://www.instagram.com/motive_9_?cplk=MWdvYzlnc3l2Znc0dw%3D%3D&utm_source=qr"
+          href={socialLinks.instagram}
           target="_blank"
           rel="noopener noreferrer"
           aria-label="Instagram (opens in a new tab)"
@@ -48,7 +49,7 @@ export function ContactFooter({
           <SocialIcon name="instagram" />
         </a>
         <a
-          href="https://www.facebook.com/profile.php?id=61596022355419"
+          href={socialLinks.facebook}
           target="_blank"
           rel="noopener noreferrer"
           aria-label="Facebook (opens in a new tab)"
@@ -63,7 +64,7 @@ export function ContactFooter({
           <SocialIcon name="twitter" />
         </span>
         <a
-          href="https://www.linkedin.com/in/motive-9-media-093774448"
+          href={socialLinks.linkedin}
           target="_blank"
           rel="noopener noreferrer"
           aria-label="LinkedIn (opens in a new tab)"
