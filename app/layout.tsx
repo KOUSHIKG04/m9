@@ -24,10 +24,13 @@ const geist = Geist({
 });
 
 const siteUrl = getSiteUrl();
+// How people type the brand. Google uses WebSite name/alternateName for the site name in results.
+const brandName = "MOTIVE 9";
+const brandAlternateNames = ["Motive9 Media", "Motive9", "Motive 9 Media"];
 const siteTitle =
-  "Creative & Social Media Agency in Shivamogga (Shimoga) | MOTIVE 9";
+  "Motive9 Media | Creative & Social Media Agency in Shivamogga (Shimoga)";
 const siteDescription =
-  "MOTIVE 9 is a freelancing team and creative, social media and web design agency in Shivamogga (Shimoga), Karnataka. Websites, apps, UI/UX, social media creatives, Meta ads and AI automation.";
+  "MOTIVE 9 (Motive9 Media) is a freelancing team and creative, social media and web design agency in Shivamogga (Shimoga), Karnataka. Websites, apps, UI/UX, social media creatives, Meta ads and AI automation.";
 // A Search Console meta token only: an HTML-file name here would print a tag Google cannot use.
 const googleVerification =
   process.env.NEXT_PUBLIC_GOOGLE_SITE_VERIFICATION?.trim();
@@ -63,7 +66,7 @@ export const metadata: Metadata = {
   openGraph: {
     title: siteTitle,
     description: siteDescription,
-    siteName: "MOTIVE 9",
+    siteName: brandName,
     type: "website",
     ...(siteUrl ? { url: siteUrl.toString() } : {}),
   },
@@ -80,7 +83,8 @@ export const metadata: Metadata = {
 const organizationSchema = {
   "@context": "https://schema.org",
   "@type": "Organization",
-  name: "MOTIVE 9",
+  name: brandName,
+  alternateName: brandAlternateNames,
   description: siteDescription,
   areaServed: agencyServiceArea,
   knowsAbout: [
@@ -105,7 +109,8 @@ const organizationSchema = {
 const websiteSchema = {
   "@context": "https://schema.org",
   "@type": "WebSite",
-  name: "MOTIVE 9",
+  name: brandName,
+  alternateName: brandAlternateNames,
   ...(siteUrl ? { url: siteUrl.toString() } : {}),
   publisher: siteUrl
     ? { "@id": `${siteUrl.toString()}#organization` }
